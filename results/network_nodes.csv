@@ -1,0 +1,40 @@
+node,kind,exposure_out_bn,exposure_in_bn,connections,betweenness
+AMD,Chipmaker,13.6,83.486,8,0.071
+Alphabet,Big tech,117.6,1233.1,8,0.125
+Amazon,Big tech,400.5,242.9,5,0.1
+Anthropic,AI lab,0.0,212.5,1,0.0
+Applied Digital,Data centre,2.47505,10.5685,9,0.196
+Bank lenders (agent: Citibank),Bank,17.5,0.0,1,0.0
+Bank lenders (agent: JPMorgan),Bank,8.2,0.0,3,0.005
+Bank lenders (agent: MUFG),Bank,8.5,0.0,1,0.0
+Bank lenders (agent: Morgan Stanley),Bank,8.572000000000001,0.0,2,0.0
+Banks (capped call counterparties),Bank,0.0,0.492,1,0.0
+Base Electron,Energy developer,0.0,2.4593,1,0.0
+Blackstone,Private capital,5.0,0.0,1,0.0
+Bond and note investors (unnamed),Bond market,540.13,0.0,10,0.182
+Broadcom,Chipmaker,114.0,35.0,2,0.001
+ChronoScale,Other company,0.0,0.01575,1,0.0
+Core Scientific,Data centre,9.9877,9.425,7,0.021
+CoreWeave,Data centre,37.792,137.7137,15,0.316
+Crux AI (Alphabet-Blackstone venture),AI venture,0.0,26.8,1,0.0
+Jane Street,Other customer,0.0,6.0,1,0.0
+Meta,Big tech,55.99600000000001,960.946,11,0.126
+Meta data centre ventures (80% partners unnamed),Data centre developer,18.476,45.196000000000005,2,0.0
+Microsoft,Big tech,20.2,364.6,2,0.002
+Nvidia,Chipmaker,132.9,521.0,8,0.059
+OpenAI,AI lab,0.0,319.7,4,0.037
+Oracle,Big tech,0.0,464.3,5,0.021
+Preferred equity investors (unnamed),Private capital,2.5,0.0,1,0.0
+Public equity investors,Equity market,100.5,0.0,3,0.006
+Texas Capital Bank,Bank,0.0585,0.0,1,0.0
+Unnamed AI lab customer (Broadcom),AI lab,0.0,114.0,1,0.0
+Unnamed AMD partners,Unnamed,0.0,8.5,1,0.0
+Unnamed CoreWeave customers,Unnamed,0.0,0.0,1,0.0
+Unnamed backstop beneficiaries,Unnamed,0.0,83.8,2,0.002
+Unnamed cloud and neocloud providers,Unnamed,52.895,0.0,3,0.003
+Unnamed customers,Unnamed,11.4,1.9,3,0.007
+Unnamed data centre landlords,Unnamed,1290.43,0.0,7,0.07
+Unnamed financial partner (Broadcom racks),Private capital,35.0,0.0,1,0.0
+Unnamed investees,Unnamed,0.0,42.321,5,0.031
+Unnamed lenders,Unnamed,111.23,0.0,3,0.021
+Unnamed suppliers,Unnamed,1822.081,10.8,6,0.018

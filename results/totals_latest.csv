@@ -1,0 +1,88 @@
+ticker,company,group,measure,value_bn,as_of,older_than_latest_filing,concept,form,filed,accession
+AMD,AMD,Chipmaker,contracted_future_revenue,0.25,2026-09-26,False,RevenueRemainingPerformanceObligation,10-Q,2026-11-04,0000002488-26-000191
+AMD,AMD,Chipmaker,debt,7.08,2026-09-26,False,DebtLongtermAndShorttermCombinedAmount,10-Q,2026-11-04,0000002488-26-000191
+AMD,AMD,Chipmaker,guarantees_max_exposure,8.5,2026-09-26,False,GuaranteeObligationsMaximumExposure,10-Q,2026-11-04,0000002488-26-000191
+AMD,AMD,Chipmaker,purchase_obligations,48.76,2026-09-26,False,UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount,10-Q,2026-11-04,0000002488-26-000191
+AMD,AMD,Chipmaker,cash,7.4,2026-09-26,False,CashAndCashEquivalentsAtCarryingValue,10-Q,2026-11-04,0000002488-26-000191
+AMD,AMD,Chipmaker,equity,68.39,2026-09-26,False,StockholdersEquity,10-Q,2026-11-04,0000002488-26-000191
+AMD,AMD,Chipmaker,revenue_annual,34.64,2025-12-27,False,RevenueFromContractWithCustomerExcludingAssessedTax,10-K,2026-02-04,0000002488-26-000018
+AMD,AMD,Chipmaker,operating_cash_flow_annual,7.71,2025-12-27,False,NetCashProvidedByUsedInOperatingActivities,10-K,2026-02-04,0000002488-26-000018
+AMD,AMD,Chipmaker,capex_annual,0.97,2025-12-27,False,PaymentsToAcquirePropertyPlantAndEquipment,10-K,2026-02-04,0000002488-26-000018
+AMZN,Amazon,Big tech,debt,180.89,2026-09-30,False,LongTermDebt,10-Q,2026-10-30,0001018724-26-000040
+AMZN,Amazon,Big tech,purchase_obligations,32.41,2024-06-30,True,UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount,10-Q,2024-08-02,0001018724-24-000130
+AMZN,Amazon,Big tech,cash,55.78,2026-09-30,False,CashAndCashEquivalentsAtCarryingValue,10-Q,2026-10-30,0001018724-26-000040
+AMZN,Amazon,Big tech,equity,613.6,2026-09-30,False,StockholdersEquity,10-Q,2026-10-30,0001018724-26-000040
+AMZN,Amazon,Big tech,revenue_annual,716.92,2025-12-31,False,RevenueFromContractWithCustomerExcludingAssessedTax,10-K,2026-02-06,0001018724-26-000004
+AMZN,Amazon,Big tech,operating_cash_flow_annual,139.51,2025-12-31,False,NetCashProvidedByUsedInOperatingActivities,10-K,2026-02-06,0001018724-26-000004
+AMZN,Amazon,Big tech,capex_annual,131.82,2025-12-31,False,PaymentsToAcquireProductiveAssets,10-K,2026-02-06,0001018724-26-000004
+APLD,Applied Digital,Data centre,contracted_future_revenue,0.05,2023-05-31,True,RevenueRemainingPerformanceObligation,10-K,2023-08-02,0001144879-23-000176
+APLD,Applied Digital,Data centre,debt,6.38,2026-08-31,False,LongTermNotesPayable+NotesPayableCurrent,10-Q,2026-10-07,0001144879-26-000059
+APLD,Applied Digital,Data centre,purchase_obligations,0.02,2025-08-31,True,UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount,10-Q,2025-10-09,0001144879-25-000069
+APLD,Applied Digital,Data centre,cash,2.95,2026-08-31,False,CashAndCashEquivalentsAtCarryingValue,10-Q,2026-10-07,0001144879-26-000059
+APLD,Applied Digital,Data centre,equity,1.6,2026-08-31,False,StockholdersEquity,10-Q,2026-10-07,0001144879-26-000059
+APLD,Applied Digital,Data centre,revenue_annual,0.61,2026-05-31,False,Revenues,10-K,2026-07-29,0001144879-26-000048
+APLD,Applied Digital,Data centre,operating_cash_flow_annual,0.09,2026-05-31,False,NetCashProvidedByUsedInOperatingActivities,10-K,2026-07-29,0001144879-26-000048
+APLD,Applied Digital,Data centre,capex_annual,2.87,2026-05-31,False,PaymentsToAcquireProductiveAssets,10-K,2026-07-29,0001144879-26-000048
+AVGO,Broadcom,Chipmaker,contracted_future_revenue,179.2,2026-08-02,False,RevenueRemainingPerformanceObligation,10-Q,2026-09-10,0001730168-26-000080
+AVGO,Broadcom,Chipmaker,debt,59.42,2026-08-02,False,LongTermDebt,10-Q,2026-09-10,0001730168-26-000080
+AVGO,Broadcom,Chipmaker,guarantees_max_exposure,29.0,2026-08-02,False,GuaranteeObligationsMaximumExposure,10-Q,2026-09-10,0001730168-26-000080
+AVGO,Broadcom,Chipmaker,purchase_obligations,126.82,2026-08-02,False,UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount,10-Q,2026-09-10,0001730168-26-000080
+AVGO,Broadcom,Chipmaker,cash,23.98,2026-08-02,False,CashAndCashEquivalentsAtCarryingValue,10-Q,2026-09-10,0001730168-26-000080
+AVGO,Broadcom,Chipmaker,equity,99.69,2026-08-02,False,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest,10-Q,2026-09-10,0001730168-26-000080
+AVGO,Broadcom,Chipmaker,revenue_annual,63.89,2025-11-02,False,RevenueFromContractWithCustomerExcludingAssessedTax,10-K,2025-12-18,0001730168-25-000121
+AVGO,Broadcom,Chipmaker,operating_cash_flow_annual,27.54,2025-11-02,False,NetCashProvidedByUsedInOperatingActivities,10-K,2025-12-18,0001730168-25-000121
+AVGO,Broadcom,Chipmaker,capex_annual,0.62,2025-11-02,False,PaymentsToAcquirePropertyPlantAndEquipment,10-K,2025-12-18,0001730168-25-000121
+CORZ,Core Scientific,Data centre,debt,4.3,2026-09-30,False,LongTermDebt,10-Q,2026-11-05,0001839341-26-000030
+CORZ,Core Scientific,Data centre,purchase_obligations,1.8,2026-09-30,False,UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount,10-Q,2026-11-05,0001839341-26-000030
+CORZ,Core Scientific,Data centre,cash,0.8,2026-09-30,False,CashAndCashEquivalentsAtCarryingValue,10-Q,2026-11-05,0001839341-26-000030
+CORZ,Core Scientific,Data centre,equity,-1.09,2026-09-30,False,StockholdersEquity,10-Q,2026-11-05,0001839341-26-000030
+CORZ,Core Scientific,Data centre,revenue_annual,0.32,2025-12-31,False,Revenues,10-K,2026-03-02,0001628280-26-013305
+CORZ,Core Scientific,Data centre,operating_cash_flow_annual,0.28,2025-12-31,False,NetCashProvidedByUsedInOperatingActivities,10-K,2026-03-02,0001628280-26-013305
+CORZ,Core Scientific,Data centre,capex_annual,0.73,2025-12-31,False,PaymentsToAcquirePropertyPlantAndEquipment,10-K,2026-03-02,0001628280-26-013305
+CRWV,CoreWeave,Data centre,contracted_future_revenue,132.3,2026-09-30,False,RevenueRemainingPerformanceObligation,10-Q,2026-11-12,0001769628-26-000465
+CRWV,CoreWeave,Data centre,debt,24.86,2026-03-31,True,LongTermDebt,10-Q,2026-05-08,0001769628-26-000222
+CRWV,CoreWeave,Data centre,cash,4.12,2026-09-30,False,CashAndCashEquivalentsAtCarryingValue,10-Q,2026-11-12,0001769628-26-000465
+CRWV,CoreWeave,Data centre,equity,4.03,2026-09-30,False,StockholdersEquity,10-Q,2026-11-12,0001769628-26-000465
+CRWV,CoreWeave,Data centre,revenue_annual,5.13,2025-12-31,False,RevenueFromContractWithCustomerExcludingAssessedTax,10-K,2026-03-02,0001769628-26-000104
+CRWV,CoreWeave,Data centre,operating_cash_flow_annual,3.06,2025-12-31,False,NetCashProvidedByUsedInOperatingActivities,10-K,2026-03-02,0001769628-26-000104
+CRWV,CoreWeave,Data centre,capex_annual,10.31,2025-12-31,False,PaymentsToAcquirePropertyPlantAndEquipment,10-K,2026-03-02,0001769628-26-000104
+GOOGL,Alphabet,Big tech,contracted_future_revenue,567.7,2026-09-30,False,RevenueRemainingPerformanceObligation,10-Q,2026-10-29,0001652044-26-000084
+GOOGL,Alphabet,Big tech,debt,126.12,2026-09-30,False,LongTermDebtNoncurrent+LongTermDebtCurrent,10-Q,2026-10-29,0001652044-26-000084
+GOOGL,Alphabet,Big tech,guarantees_max_exposure,7.6,2026-06-30,True,GuaranteeObligationsMaximumExposure,10-Q,2026-07-23,0001652044-26-000071
+GOOGL,Alphabet,Big tech,purchase_obligations,75.6,2026-03-31,True,UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount,10-Q,2026-04-30,0001652044-26-000048
+GOOGL,Alphabet,Big tech,cash,56.33,2026-09-30,False,CashAndCashEquivalentsAtCarryingValue,10-Q,2026-10-29,0001652044-26-000084
+GOOGL,Alphabet,Big tech,equity,677.55,2026-09-30,False,StockholdersEquity,10-Q,2026-10-29,0001652044-26-000084
+GOOGL,Alphabet,Big tech,revenue_annual,402.84,2025-12-31,False,Revenues,10-K,2026-02-05,0001652044-26-000018
+GOOGL,Alphabet,Big tech,operating_cash_flow_annual,164.71,2025-12-31,False,NetCashProvidedByUsedInOperatingActivities,10-K,2026-02-05,0001652044-26-000018
+GOOGL,Alphabet,Big tech,capex_annual,91.45,2025-12-31,False,PaymentsToAcquirePropertyPlantAndEquipment,10-K,2026-02-05,0001652044-26-000018
+META,Meta,Big tech,debt,83.67,2026-09-30,False,LongTermDebtNoncurrent+LongTermDebtCurrent,10-Q,2026-10-22,0001628280-26-066773
+META,Meta,Big tech,purchase_obligations,355.73,2026-09-30,False,UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount,10-Q,2026-10-22,0001628280-26-066773
+META,Meta,Big tech,cash,11.22,2026-09-30,False,CashAndCashEquivalentsAtCarryingValue,10-Q,2026-10-22,0001628280-26-066773
+META,Meta,Big tech,equity,272.39,2026-09-30,False,StockholdersEquity,10-Q,2026-10-22,0001628280-26-066773
+META,Meta,Big tech,revenue_annual,200.97,2025-12-31,False,RevenueFromContractWithCustomerExcludingAssessedTax,10-K,2026-01-29,0001628280-26-003942
+META,Meta,Big tech,operating_cash_flow_annual,115.8,2025-12-31,False,NetCashProvidedByUsedInOperatingActivities,10-K,2026-01-29,0001628280-26-003942
+META,Meta,Big tech,capex_annual,69.69,2025-12-31,False,PaymentsToAcquirePropertyPlantAndEquipment,10-K,2026-01-29,0001628280-26-003942
+MSFT,Microsoft,Big tech,contracted_future_revenue,683.0,2026-09-30,False,RevenueRemainingPerformanceObligation,10-Q,2026-10-28,0001193125-26-436133
+MSFT,Microsoft,Big tech,debt,35.48,2026-09-30,False,LongTermDebt,10-Q,2026-10-28,0001193125-26-436133
+MSFT,Microsoft,Big tech,cash,20.28,2026-09-30,False,CashAndCashEquivalentsAtCarryingValue,10-Q,2026-10-28,0001193125-26-436133
+MSFT,Microsoft,Big tech,equity,470.51,2026-09-30,False,StockholdersEquity,10-Q,2026-10-28,0001193125-26-436133
+MSFT,Microsoft,Big tech,revenue_annual,331.84,2026-06-30,False,RevenueFromContractWithCustomerExcludingAssessedTax,10-K,2026-07-29,0001193125-26-323660
+MSFT,Microsoft,Big tech,operating_cash_flow_annual,182.94,2026-06-30,False,NetCashProvidedByUsedInOperatingActivities,10-K,2026-07-29,0001193125-26-323660
+MSFT,Microsoft,Big tech,capex_annual,115.95,2026-06-30,False,PaymentsToAcquirePropertyPlantAndEquipment,10-K,2026-07-29,0001193125-26-323660
+NVDA,Nvidia,Chipmaker,contracted_future_revenue,3.9,2026-10-25,False,RevenueRemainingPerformanceObligation,10-Q,2026-12-09,0001045810-26-000101
+NVDA,Nvidia,Chipmaker,debt,32.37,2026-10-25,False,LongTermDebt,10-Q,2026-12-09,0001045810-26-000101
+NVDA,Nvidia,Chipmaker,guarantees_max_exposure,108.5,2026-07-26,True,GuaranteeObligationsMaximumExposure,10-Q,2026-08-26,0001045810-26-000075
+NVDA,Nvidia,Chipmaker,purchase_obligations,22.7,2026-01-25,True,UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount,10-K,2026-02-25,0001045810-26-000021
+NVDA,Nvidia,Chipmaker,cash,29.09,2026-10-25,False,CashAndCashEquivalentsAtCarryingValue,10-Q,2026-12-09,0001045810-26-000101
+NVDA,Nvidia,Chipmaker,equity,266.67,2026-10-25,False,StockholdersEquity,10-Q,2026-12-09,0001045810-26-000101
+NVDA,Nvidia,Chipmaker,revenue_annual,215.94,2026-01-25,False,Revenues,10-K,2026-02-25,0001045810-26-000021
+NVDA,Nvidia,Chipmaker,operating_cash_flow_annual,102.72,2026-01-25,False,NetCashProvidedByUsedInOperatingActivities,10-K,2026-02-25,0001045810-26-000021
+NVDA,Nvidia,Chipmaker,capex_annual,6.04,2026-01-25,False,PaymentsToAcquireProductiveAssets,10-K,2026-02-25,0001045810-26-000021
+ORCL,Oracle,Big tech,contracted_future_revenue,664.0,2026-08-31,False,RevenueRemainingPerformanceObligation,10-Q,2026-09-11,0001193125-26-389274
+ORCL,Oracle,Big tech,debt,129.54,2026-05-31,True,DebtLongtermAndShorttermCombinedAmount,10-K,2026-06-22,0001193125-26-277521
+ORCL,Oracle,Big tech,purchase_obligations,34.15,2026-08-31,False,UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount,10-Q,2026-09-11,0001193125-26-389274
+ORCL,Oracle,Big tech,cash,36.37,2026-08-31,False,CashAndCashEquivalentsAtCarryingValue,10-Q,2026-09-11,0001193125-26-389274
+ORCL,Oracle,Big tech,equity,66.77,2026-08-31,False,StockholdersEquity,10-Q,2026-09-11,0001193125-26-389274
+ORCL,Oracle,Big tech,revenue_annual,67.36,2026-05-31,False,RevenueFromContractWithCustomerExcludingAssessedTax,10-K,2026-06-22,0001193125-26-277521
+ORCL,Oracle,Big tech,operating_cash_flow_annual,31.98,2026-05-31,False,NetCashProvidedByUsedInOperatingActivities,10-K,2026-06-22,0001193125-26-277521
+ORCL,Oracle,Big tech,capex_annual,55.66,2026-05-31,False,PaymentsToAcquirePropertyPlantAndEquipment,10-K,2026-06-22,0001193125-26-277521

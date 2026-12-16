@@ -1,0 +1,33 @@
+measure,company,total_bn,named_bn,named_pct
+Borrowing,ALL,672.0,42.8,6.4
+Borrowing,AMD,15.2,5.0,32.8
+Borrowing,Alphabet,125.1,0.0,0.0
+Borrowing,Amazon,242.9,17.5,7.2
+Borrowing,Applied Digital,8.1,0.1,0.7
+Borrowing,Core Scientific,5.0,1.7,34.3
+Borrowing,CoreWeave,41.6,18.5,44.5
+Borrowing,Meta,84.0,0.0,0.0
+Borrowing,Nvidia,25.0,0.0,0.0
+Borrowing,Oracle,125.0,0.0,0.0
+Customer backlog,ALL,2804.2,288.3,10.3
+Customer backlog,Alphabet,567.7,16.8,3.0
+Customer backlog,Amazon,578.0,238.0,41.2
+Customer backlog,Broadcom,179.2,0.0,0.0
+Customer backlog,CoreWeave,132.3,33.5,25.3
+Customer backlog,Microsoft,683.0,0.0,0.0
+Customer backlog,Oracle,664.0,0.0,0.0
+Guarantees and backstops,ALL,323.2,117.4,36.3
+Guarantees and backstops,AMD,8.5,0.0,0.0
+Guarantees and backstops,Alphabet,80.8,10.0,12.4
+Guarantees and backstops,Applied Digital,2.4,2.4,100.0
+Guarantees and backstops,Broadcom,72.0,0.0,0.0
+Guarantees and backstops,Meta,41.5,0.0,0.0
+Guarantees and backstops,Nvidia,118.0,105.0,89.0
+Leases not yet started,ALL,1308.9,0.0,0.0
+Leases not yet started,AMD,13.3,0.0,0.0
+Leases not yet started,Alphabet,130.5,0.0,0.0
+Leases not yet started,CoreWeave,64.3,0.0,0.0
+Leases not yet started,Meta,374.2,0.0,0.0
+Leases not yet started,Microsoft,364.6,0.0,0.0
+Leases not yet started,Nvidia,74.0,0.0,0.0
+Leases not yet started,Oracle,288.0,0.0,0.0

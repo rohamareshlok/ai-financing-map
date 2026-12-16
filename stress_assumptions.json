@@ -1,0 +1,47 @@
+{
+  "_read_me": "Every number the stress tests use. Change them here and rerun src/stress_test.py. These are first-pass assumptions for scenario analysis, not forecasts.",
+  "eur_usd": 1.15,
+  "horizon_years": 2,
+  "stressed_if_loss_over_pct_of_equity": 25,
+
+  "lab_shock": {
+    "_what": "OpenAI, Anthropic and Broadcom's unnamed AI lab customer can pay only part of what they owe for two years, and their equity value falls.",
+    "labs": ["OpenAI", "Anthropic", "Unnamed AI lab customer (Broadcom)"],
+    "pay_share": 0.5,
+    "equity_value_cut": 0.5,
+    "credit_line_drawn_share": 1.0,
+    "loss_given_default_on_loans": 0.6,
+    "guarantee_draw_share": 0.3,
+    "default_contract_years": 5,
+    "contract_years": {
+      "expansion of the existing $38.0 billion multi-year commitment and commercial arrangement with OpenAI by $100.0 billion over 8.0 years": 8,
+      "AWS and OpenAI Group PBC (\"OpenAI\") announced an expansion of the existing $38.0 billion multi-year commitment": 7,
+      "by more than $100.0 billion over 10.0 years": 10,
+      "OpenAI committed to pay us up to approximately $6.5 billion through May 31, 2031": 5.7
+    }
+  },
+
+  "coreweave_default": {
+    "_what": "CoreWeave stops paying its lenders and landlords. Loss = amount owed x loss given default for each kind of claim.",
+    "loss_given_default": {
+      "secured_gpu_loan": 0.35,
+      "unsecured_bond": 0.6,
+      "convertible_bond": 0.65,
+      "equipment_financing": 0.5,
+      "revolving_credit": 0.35,
+      "landlord_lease_income": 0.5
+    }
+  },
+
+  "demand_shortfall": {
+    "_what": "Customers take only part of their contracted AI capacity over the next two years.",
+    "realised_share": 0.7,
+    "default_share_due_in_horizon": 0.5,
+    "share_due_in_horizon": {
+      "Oracle": 0.315,
+      "CoreWeave": 0.36,
+      "Microsoft": 0.6
+    },
+    "_sources": "Oracle: 13% in 12 months + half of the 37% due in months 13-36. CoreWeave: 36% within 24 months. Microsoft: weighted average duration 2.3 years, so roughly 60% assumed. Others: 50% assumed."
+  }
+}

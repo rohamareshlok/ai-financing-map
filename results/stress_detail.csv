@@ -1,0 +1,37 @@
+scenario,party,source,channel,exposure_bn,loss_bn,how,link_id
+AI lab payment shock,Amazon,OpenAI,customer_commitment,100.0,12.5,lost revenue: 50% of $12.5bn a year for 2 years,0001018724-26-000040-c1-1
+AI lab payment shock,Amazon,OpenAI,customer_commitment,38.0,5.43,lost revenue: 50% of $5.4bn a year for 2 years,0001018724-26-000040-c1-2
+AI lab payment shock,Amazon,Anthropic,customer_commitment,100.0,10.0,lost revenue: 50% of $10.0bn a year for 2 years,0001018724-26-000040-c1-3
+AI lab payment shock,Amazon,Anthropic,lending,20.0,12.0,"credit line drawn, 60% not repaid",0001018724-26-000040-c1-4
+AI lab payment shock,Amazon,Anthropic,equity_investment_made,92.5,46.25,equity stake marked down 50%,0001018724-26-000040-c1-5
+AI lab payment shock,Nvidia,OpenAI,guarantee_given,105.0,31.5,30% of the guarantee called (these leases start from 2028),0001045810-26-000069-c1-1
+AI lab payment shock,Amazon,OpenAI,equity_investment_made,35.0,17.5,equity stake marked down 50%,0001104659-26-021050-c1-1
+AI lab payment shock,Amazon,OpenAI,equity_investment_made,15.0,7.5,equity stake marked down 50%,0001104659-26-021050-c1-2
+AI lab payment shock,Broadcom,Unnamed AI lab customer (Broadcom),guarantee_given,43.0,12.9,30% of the guarantee called,0001193125-26-434271-c1-1
+AI lab payment shock,Microsoft,OpenAI,equity_investment_made,13.0,6.5,equity stake marked down 50%,0001193125-26-436133-c1-1
+AI lab payment shock,Microsoft,OpenAI,other,7.2,3.6,50% of money owed not paid,0001193125-26-436133-c1-3
+AI lab payment shock,Broadcom,Unnamed AI lab customer (Broadcom),guarantee_given,29.0,8.7,30% of the guarantee called,0001730168-26-000080-c1-1
+AI lab payment shock,Broadcom,Unnamed AI lab customer (Broadcom),lending,42.0,25.2,"credit line drawn, 60% not repaid",0001730168-26-000080-c1-2
+AI lab payment shock,CoreWeave,OpenAI,customer_commitment,6.5,1.14,lost revenue: 50% of $1.1bn a year for 2 years,0001769628-26-000465-c1-1
+CoreWeave default,Bank lenders (agent: MUFG),CoreWeave,secured gpu loan,8.5,2.97,35% loss given default,0001769628-26-000129-c1-1
+CoreWeave default,Bond and note investors (unnamed),CoreWeave,convertible bond,4.0,2.6,65% loss given default,0001769628-26-000164-c1-1
+CoreWeave default,Bond and note investors (unnamed),CoreWeave,unsecured bond,2.75,1.65,60% loss given default,0001769628-26-000183-c1-1
+CoreWeave default,Bank lenders (agent: Morgan Stanley),CoreWeave,secured gpu loan,3.1,1.08,35% loss given default,0001769628-26-000236-c1-1
+CoreWeave default,Bond and note investors (unnamed),CoreWeave,unsecured bond,1.25,0.75,60% loss given default,0001769628-26-000291-c1-1
+CoreWeave default,Bond and note investors (unnamed),CoreWeave,unsecured bond,2.3,1.38,60% loss given default,0001769628-26-000291-c1-2
+CoreWeave default,Bank lenders (agent: JPMorgan),CoreWeave,secured gpu loan,2.6,0.91,35% loss given default,0001769628-26-000357-c1-1
+CoreWeave default,Bond and note investors (unnamed),CoreWeave,convertible bond,4.2,2.73,65% loss given default,0001769628-26-000432-c1-1
+CoreWeave default,Unnamed data centre landlords,CoreWeave,landlord lease income,47.4,23.7,50% loss given default,0001769628-26-000465-c1-6
+CoreWeave default,Unnamed data centre landlords,CoreWeave,landlord lease income,16.9,8.45,50% loss given default,0001769628-26-000465-c1-7
+CoreWeave default,Unnamed lenders,CoreWeave,equipment financing,7.4,3.7,50% loss given default,0001769628-26-000465-c1-10
+CoreWeave default,Unnamed lenders,CoreWeave,revolving credit,1.2,0.42,35% loss given default,0001769628-26-000465-c1-11
+CoreWeave default,Bank lenders (agent: Morgan Stanley),CoreWeave,secured gpu loan,4.347,1.52,35% loss given default,0001769628-26-000496-c1-1
+CoreWeave default,Core Scientific,CoreWeave,landlord lease income,7.484,3.74,50% loss given default,0001839341-26-000030-c1-2
+CoreWeave default,Core Scientific,CoreWeave,landlord lease income,1.8,0.9,50% loss given default,0001839341-26-000030-c1-3
+CoreWeave default,Bond and note investors (unnamed),Applied Digital (via CoreWeave rent),landlord's bonds,2.35,0.7,half of the unsecured loss rate: secured on data centres that can be re-let,0001144879-26-000059-c1-1
+Demand shortfall,Amazon,All customers,customer backlog,289.0,86.7,30% of the $289bn due in 2 years not taken,0001018724-26-000040-c1-9
+Demand shortfall,Oracle,All customers,customer backlog,209.16,62.75,30% of the $209bn due in 2 years not taken,0001193125-26-389274-c1-1
+Demand shortfall,Microsoft,All customers,customer backlog,409.8,122.94,30% of the $410bn due in 2 years not taken,0001193125-26-436133-c1-4
+Demand shortfall,Alphabet,All customers,customer backlog,283.85,85.16,30% of the $284bn due in 2 years not taken,0001652044-26-000084-c1-1
+Demand shortfall,Broadcom,All customers,customer backlog,89.6,26.88,30% of the $90bn due in 2 years not taken,0001730168-26-000080-c1-4
+Demand shortfall,CoreWeave,All customers,customer backlog,47.628,14.29,30% of the $48bn due in 2 years not taken,0001769628-26-000465-c1-5

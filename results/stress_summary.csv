@@ -1,0 +1,19 @@
+scenario,party,loss_bn,exposure_bn,equity_bn,debt_bn,op_cash_flow_bn,loss_pct_equity,loss_pct_2y_cash_flow,flag
+AI lab payment shock,Amazon,111.18,400.5,613.6,180.89,139.51,18.1,39.8,
+AI lab payment shock,Broadcom,46.8,114.0,99.69,59.42,27.54,46.9,85.0,loss above 25% of equity
+AI lab payment shock,Nvidia,31.5,105.0,266.67,32.37,102.72,11.8,15.3,
+AI lab payment shock,Microsoft,10.1,20.2,470.51,35.48,182.94,2.1,2.8,
+AI lab payment shock,CoreWeave,1.14,6.5,4.03,24.86,3.06,28.3,18.6,loss above 25% of equity
+CoreWeave default,Unnamed data centre landlords,32.15,64.3,,,,,,no public balance sheet
+CoreWeave default,Bond and note investors (unnamed),9.81,16.85,,,,,,no public balance sheet
+CoreWeave default,Core Scientific,4.64,9.28,-1.09,4.3,0.28,,828.6,equity already negative
+CoreWeave default,Unnamed lenders,4.12,8.6,,,,,,no public balance sheet
+CoreWeave default,Bank lenders (agent: MUFG),2.97,8.5,,,,,,no public balance sheet
+CoreWeave default,Bank lenders (agent: Morgan Stanley),2.6,7.45,,,,,,no public balance sheet
+CoreWeave default,Bank lenders (agent: JPMorgan),0.91,2.6,,,,,,no public balance sheet
+Demand shortfall,Microsoft,122.94,409.8,470.51,35.48,182.94,26.1,33.6,loss above 25% of equity
+Demand shortfall,Amazon,86.7,289.0,613.6,180.89,139.51,14.1,31.1,
+Demand shortfall,Alphabet,85.16,283.85,677.55,126.12,164.71,12.6,25.9,
+Demand shortfall,Oracle,62.75,209.16,66.77,129.54,31.98,94.0,98.1,loss above 25% of equity
+Demand shortfall,Broadcom,26.88,89.6,99.69,59.42,27.54,27.0,48.8,loss above 25% of equity
+Demand shortfall,CoreWeave,14.29,47.63,4.03,24.86,3.06,354.6,233.5,loss above 25% of equity
